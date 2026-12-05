@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHANTOM X | Digital Security</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">PHANTOM <span>X</span></div>
+  <div class="status"><span class="dot"></span> SYSTEM ONLINE</div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <p class="menu-title">MAIN MENU</p>
+    <a href="#dashboard" class="menu-item">⌂ Dashboard</a>
+    <a href="#translator" class="menu-item">⌘ Translator</a>
+    <a href="#nexo" class="menu-item">◈ NEXO</a>
+    <a href="#core" class="menu-item">◉ Phantom Core</a>
+    <a href="#security" class="menu-item">⬡ Security Center</a>
+
+    <div class="sidebar-footer">
+      PHANTOM X<br>VERSION 1.0
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <section id="dashboard">
+      <p class="eyebrow">CONTROL CENTER / 001</p>
+      <h1>WELCOME TO <span>PHANTOM X</span></h1>
+      <p class="description">
+        Plataforma de traducción y seguridad digital.
+      </p>
+
+      <div class="grid">
+        <article class="module">
+          <h2>PX TRANSLATOR</h2>
+          <p>Sistema de cifrado y descifrado.</p>
+          <a href="#translator">OPEN MODULE →</a>
+        </article>
+        <article class="module">
+          <h2>NEXO</h2>
+          <p>Asistente interactivo de seguridad.</p>
+          <a href="#nexo">OPEN MODULE →</a>
+        </article>
+        <article class="module">
+          <h2>PHANTOM CORE 3.0</h2>
+          <p>Centro de análisis y alertas.</p>
+          <a href="#core">OPEN MODULE →</a>
+        </article>
+        <article class="module">
+          <h2>SECURITY CENTER</h2>
+          <p>Prevención y protección digital.</p>
+          <a href="#security">OPEN MODULE →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="translator" class="content-section">
+      <p class="eyebrow">MODULE / 002</p>
+      <h2>PHANTOM X TRANSLATOR</h2>
+      <p>PX 3.6 · Encryption environment</p>
+      <div class="placeholder">
+        Motor PX 3.6 pendiente de conexión.
+        Se conservarán las equivalencias originales.
+      </div>
+    </section>
+
+    <section id="nexo" class="content-section">
+      <p class="eyebrow">MODULE / 003</p>
+      <h2>NEXO ASSISTANT</h2>
+      <p>Interactive intelligence environment</p>
+
+      <div class="nexo-layout">
+
+        <div class="chat-panel">
+          <div class="chat-heading">
+            <div>
+              <h3>NEXO</h3>
+              <span class="online-label">● RULE ENGINE ACTIVE</span>
+            </div>
+            <button id="clearChat" class="small-button">
+              Nueva conversación
+            </button>
+          </div>
+
+          <div id="chatMessages" class="chat-messages"
+               aria-live="polite">
+            <div class="message bot">
+              <strong>NEXO</strong>
+              <p>
+                ¡Hola! Soy NEXO, tu asistente de seguridad digital.
+                Puedo ayudarte a aprender, prevenir riesgos y
+                resolver dudas. ¿En qué puedo ayudarte?
+              </p>
+            </div>
+          </div>
+
+          <form id="chatForm" class="chat-form">
+            <input
+              id="userInput"
+              type="text"
+              maxlength="1000"
+              placeholder="Escribe tu mensaje..."
+              autocomplete="off"
+              required
+            >
+            <button type="submit" id="sendButton">Enviar ↑</button>
+          </form>
+
+          <p class="privacy-note">
+            No compartas contraseñas, datos personales ni información privada.
+          </p>
+        </div>
+
+        <aside class="alert-panel">
+          <h3>LIVE ALERTS</h3>
+          <div id="liveStatus" class="alert-status">
+            SYSTEM NORMAL
+          </div>
+          <div id="liveAlerts" aria-live="polite">
+            <p class="empty-alert">Sin alertas recientes.</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="core" class="content-section">
+      <p class="eyebrow">MODULE / 004</p>
+      <h2>PHANTOM CORE 3.0</h2>
+      <p>FORENSIC ALERT ENVIRONMENT</p>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span>EVENTOS REGISTRADOS</span>
+          <strong id="eventCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>ALERTAS HIGH</span>
+          <strong id="highCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>ALERTAS CRITICAL</span>
+          <strong id="criticalCount">0</strong>
+        </article>
+      </div>
+
+      <h3>FORENSIC EVENT LOG</h3>
+      <div id="forensicLog" class="forensic-log">
+        <p class="empty-alert">Esperando eventos...</p>
+      </div>
+      <button id="clearLogs" class="small-button">
+        Limpiar registros de esta sesión
+      </button>
+      <p class="privacy-note">
+        Los registros son locales y temporales. No constituyen
+        pruebas de una conducta ni identifican a una persona.
+      </p>
+    </section>
+
+    <section id="security" class="content-section">
+      <p class="eyebrow">MODULE / 005</p>
+      <h2>SECURITY CENTER</h2>
+      <p>Digital protection environment</p>
+      <div class="placeholder">
+        Educación, prevención y protección digital.
+        NEXO puede orientar sobre seguridad de cuentas,
+        privacidad y prevención del ciberacoso.
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  PHANTOM X © 2026 · DIGITAL SECURITY PLATFORM
+</footer>
+
+<script src="nexo.js"></script>
+</body>
+</html>
